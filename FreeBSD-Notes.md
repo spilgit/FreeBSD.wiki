@@ -1,0 +1,1 @@
+This page is to help with FreeBSD install to run as a webserver.
